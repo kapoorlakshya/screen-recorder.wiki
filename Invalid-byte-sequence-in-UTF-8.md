@@ -5,6 +5,8 @@
 
 This will raise `ArgumentError (invalid byte sequence in UTF-8)` because of unsupported characters being present in the text.
 
-**Workaround**
+**Workarounds**
 
-Workaround is to open or switch to a web page with a clean title, start the recording, and then switch back to the window title with unsupported characters.
+1. Manually copy-paste the output from `#fetch` as input.
+
+2. Second workaround is to open or switch to a web page with a clean title, start the recording, and then switch back to the window title with unsupported characters.
