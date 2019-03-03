@@ -12,4 +12,5 @@ This will raise `ArgumentError (invalid byte sequence in UTF-8)` because of unsu
 2. Second workaround is to open the browser, fetch and use the title before navigating to the website, start the recording, and then access the web site with the "unsupported" title.
 
 **Possible Fix**
+
 https://thoughtbot.com/blog/fight-back-utf-8-invalid-byte-sequences
