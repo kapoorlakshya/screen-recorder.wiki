@@ -15,3 +15,5 @@ opts = { input:     ':1',
          output:    'recording.mkv',
          framerate: 15.0 }
 ```
+
+Alternatively, you can use the [Xvfb](https://github.com/mits87/Xvfb) gem.
