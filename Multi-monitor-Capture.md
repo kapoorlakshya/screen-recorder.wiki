@@ -15,3 +15,22 @@ ScreenRecorder::Desktop.new(output: 'recording.mkv', advanced: advanced)
 advanced:  { video_size: '1920x1080' }
 ScreenRecorder::Desktop.new(input: ':0.0+1920,0', output: 'recording.mkv', advanced: advanced)
 ```
+
+Replace `:0.0` with your display number if applicable.
+
+#### macOS (avfoundation)
+
+Retrieve the list of available input devices and pass in the display number as `input`. For example, if your device list looks like this:
+
+```
+$ ffmpeg -f avfoundation -list_devices true -i ""
+AVFoundation input device @ 0x7fc74141a0c0] AVFoundation video devices:
+[AVFoundation input device @ 0x7fc74141a0c0] [0] HD-camera FaceTime (integrated)
+[AVFoundation input device @ 0x7fc74141a0c0] [1] Capture screen 0
+[AVFoundation input device @ 0x7fc74141a0c0] [2] Capture screen 1
+[AVFoundation input device @ 0x7fc74141a0c0] AVFoundation audio devices:
+[AVFoundation input device @ 0x7fc74141a0c0] [0] Built-in Input
+[AVFoundation input device @ 0x7fc74141a0c0] [1] Boom2Device
+```
+
+Pass in `input: 2` (`[2] Capture screen 1`) to record the second screen.
