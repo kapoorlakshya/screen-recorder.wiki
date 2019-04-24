@@ -5,25 +5,13 @@ If you have two screens running at `1920x1080`, the total resolution is `3840x10
 #### Microsoft Windows (gdigrab)
 
 ```ruby
-opts = { input:     'desktop',
-         output:    'recording.mp4',
-         framerate: 15,
-         advanced:  {
-           offset_x:   1921,
-           offset_y:   0,
-           video_size: '1920x1080'
-         }
-}
+advanced: { offset_x: 1921, offset_y: 0, video_size: '1920x1080' }
+ScreenRecorder::Desktop.new(output: 'recording.mkv', advanced: advanced)
 ```
 
 #### Linux (x11grab)
 
 ```ruby
-opts = { input:     ':0.0+1920,0',
-         output:    'recording.mp4',
-         framerate: 15,
-         advanced:  {
-           video_size: '1920x1080'
-         }
-}
+advanced:  { video_size: '1920x1080' }
+ScreenRecorder::Desktop.new(input: ':0.0+1920,0', output: 'recording.mkv', advanced: advanced)
 ```
