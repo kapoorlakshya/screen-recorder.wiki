@@ -2,4 +2,4 @@ If you get a black screen when recording a Chrome window, turn off Hardware Acce
 
 ![Disable Chrome Hardware Acceleration](https://images2.imgbox.com/a4/d8/y82A4WZf_o.png)
 
-This applies to any other tools (windows) that support hardware acceleration.
+This applies to all tools (windows) that support hardware acceleration.
