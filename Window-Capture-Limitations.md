@@ -6,4 +6,4 @@ is a workaround documented in the [wiki](https://github.com/kapoorlakshya/screen
 4. `#fetch` only returns the title from a currently active (visible) window for the given process.
 5. `#fetch` may return `ArgumentError (invalid byte sequence in UTF-8)` for a window title with non `UTF-8` characters. See [wiki](https://github.com/kapoorlakshya/screen-recorder/wiki/Invalid-byte-sequence-in-UTF-8)
 for workaround.
-6. Disable Hardware Accelration to avoid capturing a black video. See wiki entry for this.
+6. Disable Hardware Acceleration to avoid capturing a black video. See wiki entry for this [here](https://github.com/kapoorlakshya/screen-recorder/wiki/Black-Screen-on-Chrome).
